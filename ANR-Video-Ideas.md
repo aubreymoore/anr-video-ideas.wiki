@@ -6,17 +6,17 @@
 
 * [Mosquito Control: Finding and Destroying Breeding Sites](https://youtu.be/mkEmcjaFiko)
 
-*Seed propagation
+* Seed propagation
 
-*Asexual propagation methods
+* Asexual propagation methods
 
-*Plant care (irrigation. Feeding, weeding, pest and disease mgmt, mulching)
+* Plant care (irrigation. Feeding, weeding, pest and disease mgmt, mulching)
 
-*Field monitor basic pest and disease identification and control
+* Field monitor basic pest and disease identification and control
 
-*Soil quality/ media...ammendments
+* Soil quality/ media...ammendments
 
-*Harvest
+* Harvest
 
 * Post harvest/shelf life
 
