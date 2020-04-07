@@ -1,4 +1,4 @@
-Welcome to the anr-video-ideas wiki!
+# List of Ideas for Videos
 
 ## Pest Management
 
