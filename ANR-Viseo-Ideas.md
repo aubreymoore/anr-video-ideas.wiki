@@ -1,4 +1,0 @@
-## Pest Management
-
-## Container Gardening
-
