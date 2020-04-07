@@ -6,34 +6,47 @@
 
 * [Mosquito Control: Finding and Destroying Breeding Sites](https://youtu.be/mkEmcjaFiko)
 
-
 *Seed propagation
+
 *Asexual propagation methods
+
 *Plant care (irrigation. Feeding, weeding, pest and disease mgmt, mulching)
-Field monitor basic pest and disease identification and control
-Soil quality/ media...ammendments
-Harvest
-Post harvest/shelf life
 
-Harvesting for seed
-Seed storage
+*Field monitor basic pest and disease identification and control
 
-Container gardening
-Plant bed
-Vertical gardening
+*Soil quality/ media...ammendments
 
-Poultry for eggs and meat
+*Harvest
 
-Wild chicken catching and raising for food
+* Post harvest/shelf life
 
-Livestock raising and or hunting???
+* Harvesting for seed
 
-Raising tilapia (aquaculture)
+* Seed storage
 
-Hydroponics
+* Container gardening
 
-Aquaponics
+* Plant bed
 
-Cash crops (fast crops)
-Long term crops (banana, taro..
-Fruit tree 
+* Vertical gardening
+
+* Poultry for eggs and meat
+
+* Wild chicken catching and raising for food
+
+* Livestock raising and or hunting???
+
+* Raising tilapia (aquaculture)
+
+* Hydroponics
+
+* Aquaponics
+
+* Cash crops (fast crops)
+
+* Long term crops (banana, taro..
+
+* Fruit tree 
+
+* Favorite fruit bat recipes
+
