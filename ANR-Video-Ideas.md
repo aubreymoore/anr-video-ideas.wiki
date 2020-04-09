@@ -4,8 +4,6 @@
 * Intro to iNaturalist
 * [Mosquito Control: Finding and Destroying Breeding Sites](https://youtu.be/mkEmcjaFiko)
 * Field monitor basic pest and disease identification and control
-
-
 ## Gardening
 
 * Seed propagation
